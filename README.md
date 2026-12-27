@@ -1,42 +1,33 @@
 # Mohamed AbdulQadir
 
-**Cybersecurity graduate · Governance, risk and third-party risk · UAE**
+**Cybersecurity graduate in the UAE · Governance, risk and digital forensics**
 
-I studied Cyber Security at Bath Spa University and graduated with Upper Second-Class Honours (2:1) in 2026. Before my degree, I reviewed business customer records in banking, documented risk issues and coordinated follow-up in Arabic and English.
+I reviewed business customer records, documented risk issues and coordinated follow-up in Arabic and English before studying cyber security at Bath Spa University. I’m looking for junior roles in cyber GRC, technology risk, IT audit, digital forensics and defensive security.
 
-## Selected projects
+[Email me](mailto:moe@moeqadir.com) · [LinkedIn](https://www.linkedin.com/in/mohammed-abdulqadir-2b0ba921b/)
 
-### Falcon Ridge · Third-party cyber risk
+## Practical work
 
-**Educational simulation · Core programme complete · Dashboard in progress**
+| Project | What you can explore | Format |
+| --- | --- | --- |
+| [File integrity lab](labs/file-integrity/README.md) | Compare a file with a trusted reference and detect a change using Python and SHA-256. | Runnable exercise |
+| [AlphaDocs investigation](case-studies/alphadocs/README.md) | Use USB, browser and Recycle Bin evidence to test an investigation timeline. | Digital forensics coursework |
+| [IoT encryption](case-studies/iot-encryption/README.md) | Compare how MQTT, CoAP and Zigbee protect data in different configurations. | University research |
+| [Teletainment resilience strategy](case-studies/teletainment/README.md) | Prioritise network segmentation, incident response and recovery after ransomware. | Simulated assessment |
 
-How should a bank decide which suppliers need a closer security review? This programme uses a fictional UAE bank and synthetic supplier data. It includes a tiering method, a findings register, regulatory mapping, a board risk report and Python code with automated tests.
+## Independent GRC projects
 
-The simulation covered ten suppliers, with five assessed in depth. Of 253 applicable controls, 180 rated effective. The assessment recorded 77 open findings.
+**Falcon Ridge · Third-party cyber risk**  
+Educational simulation for a fictional UAE bank. The programme prioritised ten synthetic suppliers and assessed five in depth. Of 253 applicable controls, 180 rated effective. The assessment recorded 77 open findings. The core programme includes a risk register, regulatory mapping, a board report and Python tests. The dashboard is in progress.
 
-### BankShield GRC · Banking platform design
-
-**Design stage · Application development pending**
-
-This fictional banking project explores how a risk decision can be traced back to its supporting evidence. The design covers requirements, architecture, a register of 40 open threat scenarios and separate permissions for requesters and approvers. The database design is under review.
+**BankShield GRC · Banking platform design**  
+A fictional bank needs to trace risk decisions back to evidence. The design covers access permissions, separation of duties and 40 open threat scenarios. The database design is under review. Application development is pending.
 
 Both project repositories are private.
 
-## University research and coursework
-
-| Topic | What I explored |
-| --- | --- |
-| IoT encryption | How configuration affects data protection in MQTT, CoAP and Zigbee. |
-| Digital forensics | A simulated insider investigation using Autopsy to examine USB artefacts, browser history and Recycle Bin records. |
-| Cyber resilience | Recommendations for segmentation, incident response and recovery after a simulated ransomware incident. |
-| Human activity recognition | I coordinated and led the presentation for our IoT group project. |
-
 ## Education and development
 
-- **BSc (Hons) Cyber Security**, Bath Spa University, UAE, 2026.
+- **BSc (Hons) Cyber Security**, Bath Spa University, UAE, 2026. Upper Second-Class Honours (2:1).
 - **Capture the Flag finalist**, School of Cyber Defense, GISEC Global 2025.
-- **Preparing for CompTIA Security+**, exam pending.
-
-## Contact
-
-[Email me](mailto:moe@moeqadir.com) · [LinkedIn](https://www.linkedin.com/in/mohammed-abdulqadir-2b0ba921b/)
+- **Group coursework**, IoT human activity recognition. I coordinated and led the presentation.
+- **CompTIA Security+**, preparing for the exam.
