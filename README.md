@@ -1,10 +1,8 @@
-# Mohamed Abdelgadir Mirghani Mohamed
+# Mohammed Abdulqadir Mirghani Mohammed
 
 **Cybersecurity graduate · Governance, risk and third-party risk · UAE**
 
 I studied Cyber Security at Bath Spa University and graduated with Upper Second-Class Honours (2:1) in 2026. Before my degree, I reviewed business customer records in banking, documented risk issues and coordinated follow-up in Arabic and English.
-
-I’m looking for junior roles in cyber GRC, technology risk, IT audit, digital forensics and defensive security.
 
 ## Selected projects
 
