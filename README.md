@@ -14,6 +14,9 @@ I reviewed business customer records, documented risk issues and coordinated fol
 | [AlphaDocs investigation](case-studies/alphadocs/README.md) | Use USB, browser and Recycle Bin evidence to test an investigation timeline. | Digital forensics coursework |
 | [IoT encryption](case-studies/iot-encryption/README.md) | Compare how MQTT, CoAP and Zigbee protect data in different configurations. | University research |
 | [Teletainment resilience strategy](case-studies/teletainment/README.md) | Prioritise network segmentation, incident response and recovery after ransomware. | Simulated assessment |
+| [STEM Events Database](case-studies/stem-events/README.md) | Design a relational schema for events, venues and tickets and retrieve records with SQL joins. | Database coursework |
+| [Colonial Pipeline](case-studies/colonial-pipeline/README.md) | Explore how ransomware can disrupt a critical service and what a recovery plan needs to cover. | Incident case study |
+| [Critical infrastructure assessment](case-studies/critical-infrastructure/README.md) | Prioritise risks for a fictional electricity provider using service impact and operational context. | Simulated assessment |
 
 ## Independent GRC projects
 
