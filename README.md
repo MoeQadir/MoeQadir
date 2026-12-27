@@ -1,4 +1,4 @@
-# Mohammed Abdulqadir Mirghani Mohammed
+# Mohamed AbdulQadir
 
 **Cybersecurity graduate · Governance, risk and third-party risk · UAE**
 
